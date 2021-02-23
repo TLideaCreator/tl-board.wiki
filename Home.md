@@ -1,1 +1,2 @@
-Welcome to the tl-board wiki!
+# TL-Board
+[功能设计](./功能设计)
